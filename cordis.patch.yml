@@ -1,0 +1,37 @@
+# Root bundle patch for the public DSH workspace plugins repository.
+# One GitHub install provides both Host plugins.
+- insert:
+    - id: workspace-memory
+      name: 'dsh-dsh-workspace-plugins/memory'
+      config:
+        memoryDir: .dsh-memory
+        coreFile: CORE.md
+        coreMaxChars: 3500
+        promptMaxChars: 6000
+        sessionDigestMaxChars: 9000
+        maxSessions: 60
+        maxPromptPreviewChars: 300
+        maxConclusionPreviewChars: 600
+        maxPromptsPerSession: 40
+        maxConclusionsPerSession: 18
+        maxFilesListed: 40
+        maxCorpusChars: 400000
+        memoryMaxChars: 60000
+        wikiStaleDays: 30
+        excludeOrigins:
+          - subagent
+          - side
+          - rewind
+    - id: workspace-tidy
+      name: 'dsh-dsh-workspace-plugins/tidy'
+      config:
+        enabled: true
+        archiveDir: 归档
+        monthSubdir: true
+        dryRun: false
+        maxFilesPerTurn: 40
+        noticeHours: 24
+        excludeOrigins:
+          - subagent
+          - side
+          - rewind

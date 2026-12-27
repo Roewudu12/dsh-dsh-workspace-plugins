@@ -1,0 +1,56 @@
+{
+  "name": "dsh-dsh-workspace-plugins",
+  "version": "0.2.0",
+  "type": "module",
+  "description": "DSH workspace plugins: cross-session workspace memory with an LLM-wiki-lite knowledge layer, plus automatic root-file tidying into dated archive folders.",
+  "license": "MIT",
+  "icon": "./icon.svg",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Roewudu12/dsh-dsh-workspace-plugins.git"
+  },
+  "engines": {
+    "dsh": "^0.4.0-rc.1"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./memory": "./workspace-memory/index.js",
+    "./memory/package.json": "./workspace-memory/package.json",
+    "./memory/icon": "./workspace-memory/icon.svg",
+    "./memory/locale/*.json": "./workspace-memory/locale/*.json",
+    "./tidy": "./workspace-tidy/index.js",
+    "./tidy/package.json": "./workspace-tidy/package.json",
+    "./tidy/icon": "./workspace-tidy/icon.svg",
+    "./tidy/locale/*.json": "./workspace-tidy/locale/*.json",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE",
+    "icon.svg",
+    "locale",
+    "scripts",
+    "workspace-memory/index.js",
+    "workspace-memory/cordis.patch.yml",
+    "workspace-memory/package.json",
+    "workspace-memory/README.md",
+    "workspace-memory/icon.svg",
+    "workspace-memory/locale",
+    "workspace-tidy/index.js",
+    "workspace-tidy/cordis.patch.yml",
+    "workspace-tidy/package.json",
+    "workspace-tidy/README.md",
+    "workspace-tidy/icon.svg",
+    "workspace-tidy/locale"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

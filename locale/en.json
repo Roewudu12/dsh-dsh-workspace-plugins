@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "DSH workspace plugins",
+    "description": "Installs two DSH Host plugins in one bundle: workspace session memory (injected CORE.md plus on-demand MEMORY.md, session digests and an llm-wiki-lite knowledge layer with claims, wikilinks, BM25 search and lint) and workspace tidy (moves files newly created in the workspace root during a turn into dated folders under 归档/, moves only, undoable). Works with Web and IM sessions such as WeChat. No third-party runtime dependencies; data stays in each workspace's .dsh-memory and 归档 folders."
+  }
+}
