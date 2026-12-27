@@ -1,0 +1,14 @@
+- insert:
+    - id: workspace-tidy
+      name: '@local/dsh-workspace-tidy'
+      config:
+        enabled: true
+        archiveDir: 归档
+        monthSubdir: true
+        dryRun: false
+        maxFilesPerTurn: 40
+        noticeHours: 24
+        excludeOrigins:
+          - subagent
+          - side
+          - rewind

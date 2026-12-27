@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Workspace session memory",
+    "description": "Adds the workspace_memory tool and injects one small shared core memory (CORE.md) into every session of a workspace, including IM channels such as WeChat; full MEMORY.md and per-session digests stay on disk for on-demand search. collect builds digests plus a full corpus and an incremental _delta.md of changed sessions; save writes MEMORY.md and optionally CORE.md. Includes an LLM-wiki-lite knowledge layer under .dsh-memory/wiki: typed entity/concept pages, claims with evidence and validity, wikilinks, BM25+exact search, neighbor queries and deterministic lint, with no vector dependency. Only top-level sessions in the same working directory are summarized; subagent, side and rewind sessions are excluded. Nothing is summarized in the background."
+  }
+}

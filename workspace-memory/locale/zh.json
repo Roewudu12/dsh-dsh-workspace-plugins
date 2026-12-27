@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "工作区会话记忆",
+    "description": "提供 workspace_memory 工具，并把一份精简的共享核心记忆 CORE.md 注入同一工作区的所有会话（包括微信等 IM 渠道）；完整 MEMORY.md 与会话摘要留在磁盘上按需检索。collect 生成摘要、全量 corpus 和只含变化会话的增量 _delta.md；save 写入完整 MEMORY.md，并可同时写入精简 CORE.md。内置 llm-wiki-lite 知识层（.dsh-memory/wiki）：实体/概念页面、带证据和时效的 claims、[[互链]]、BM25+精确检索、邻接查询与确定性 lint，暂不依赖向量库。只归纳同一工作目录下的顶层会话，排除子代理、侧会话与回退分叉会话；不会在后台自动归纳。"
+  }
+}

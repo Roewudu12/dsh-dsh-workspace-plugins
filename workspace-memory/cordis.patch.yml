@@ -1,0 +1,19 @@
+- insert:
+    - id: workspace-memory
+      name: '@local/dsh-workspace-memory'
+      config:
+        memoryDir: .dsh-memory
+        promptMaxChars: 6000
+        sessionDigestMaxChars: 9000
+        maxSessions: 60
+        maxPromptPreviewChars: 300
+        maxConclusionPreviewChars: 600
+        maxPromptsPerSession: 40
+        maxConclusionsPerSession: 18
+        maxFilesListed: 40
+        maxCorpusChars: 400000
+        memoryMaxChars: 60000
+        excludeOrigins:
+          - subagent
+          - side
+          - rewind

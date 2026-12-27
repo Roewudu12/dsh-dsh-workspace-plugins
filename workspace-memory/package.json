@@ -1,0 +1,25 @@
+{
+  "name": "@local/dsh-workspace-memory",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Cross-session, channel-independent long-term memory for DSH workspaces.",
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "locale",
+    "icon.svg",
+    "README.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

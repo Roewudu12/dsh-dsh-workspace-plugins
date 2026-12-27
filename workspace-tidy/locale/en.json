@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Workspace auto-tidy",
+    "description": "When a turn ends, moves files newly created in the workspace root (scripts, reports and other matching artifacts) into dated folders under the archive directory. Moves only, never deletes. Existing files, files referenced in the reply or by delivery tools, protected names, and subagent or side sessions are skipped. Every move is recorded in the archive's tidy log; the workspace_tidy tool shows the log and can undo the latest batch. Injects a short folder convention into the system prompt."
+  }
+}
