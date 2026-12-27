@@ -14,7 +14,7 @@
 推荐克隆仓库到固定目录（不要删，DSH 本地安装会以目录/链接方式引用）：
 
 ```powershell
-git clone https://github.com/<你的GitHub账号>/dsh-workspace-plugins.git D:\dsh-plugins\dsh-workspace-plugins
+git clone https://github.com/Roewudu12/dsh-dsh-workspace-plugins.git D:\dsh-plugins\dsh-workspace-plugins
 ```
 
 然后在 DSH Desktop：**Plugins → Add plugin（本地目录）**，分别选择：
@@ -96,7 +96,7 @@ node workspace-tidy/test/selftest.mjs
 
 ```powershell
 cd D:\deepseek\robot\mili\plugins
-git remote add origin https://github.com/<你的GitHub账号>/dsh-workspace-plugins.git
+git remote add origin https://github.com/Roewudu12/dsh-dsh-workspace-plugins.git
 git push -u origin main
 ```
 
